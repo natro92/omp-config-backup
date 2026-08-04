@@ -1,0 +1,26 @@
+shellPath: C:\Users\natro92\scoop\apps\git\current\bin\bash.exe
+modelRoles: 
+  plan: x666/glm-5.2
+  slow: zmoon/grok-4.5:xhigh
+  default: nvidia-cpa/deepseek-v4-pro
+setupVersion: 1
+theme: 
+  dark: obsidian
+  light: light-meadow
+symbolPreset: unicode
+colorBlindMode: false
+model: 
+  loopGuard: 
+    enabled: true
+omitThinking: false
+hideThinkingBlock: false
+compaction: 
+  enabled: true
+  strategy: snapcompact
+  thresholdPercent: 60
+  midTurnEnabled: true
+retry: 
+  fallbackChains: 
+    42w/glm-5.2: 
+      - sensenova/glm-5.2
+defaultThinkingLevel: auto
